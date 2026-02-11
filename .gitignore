@@ -1,0 +1,25 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+~$*
+
+# Large media (track via Git LFS if needed)
+*.psd
+*.ai
+*.sketch
+
+# Credentials
+.env
+*.key
+credentials/
